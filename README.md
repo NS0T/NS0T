@@ -4,7 +4,7 @@
 
 ### Alex
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=500&lines=Meow+:3; nyaaa; :3" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=500&lines=Meow+%3A3;nyaaa;%3A3" alt="Meow :3" />
 
 <br/>
 
